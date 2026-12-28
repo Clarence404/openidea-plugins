@@ -25,3 +25,8 @@ sha256 = "db38143117c29cea574dc2a17f2910d1ce335133100cca211079ac31b0c31946"
 version = "0.3.14"
 package = "https://github.com/Clarence404/openidea-mybatisx/releases/download/v0.3.14/clarence404.mybatisx-0.3.14.oiplugin"
 sha256 = "3aef16a35e24c4231a90204506b526f2f34b32b9a171d55271f68685a0efb6b0"
+
+[[versions]]
+version = "0.3.15"
+package = "https://github.com/Clarence404/openidea-mybatisx/releases/download/v0.3.15/clarence404.mybatisx-0.3.15.oiplugin"
+sha256 = "5cc9b86a55fedcf7da87f5ebea15fa4eec63cb3da6b8668ee7bee84db5cfa995"
