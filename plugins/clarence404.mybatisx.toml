@@ -2,6 +2,6 @@ repository = "https://github.com/Clarence404/openidea-mybatisx"
 suggest = ["pom.xml", "build.gradle", "build.gradle.kts"]
 
 [[versions]]
-version = "0.3.9"
-package = "https://github.com/Clarence404/openidea-mybatisx/releases/download/v0.3.9/clarence404.mybatisx-0.3.9.oiplugin"
-sha256 = "ef6557682e05d0373c7b635c77da6170defa1faf2c9e708f380d1f8266af9a93"
+version = "0.3.10"
+package = "https://github.com/Clarence404/openidea-mybatisx/releases/download/v0.3.10/clarence404.mybatisx-0.3.10.oiplugin"
+sha256 = "700347075e361d5b7299be04603bb19cb306986c4842e5af0c0b278e5efd530b"
