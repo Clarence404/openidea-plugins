@@ -1,0 +1,6 @@
+repository = "https://github.com/WuLiAooo/openidea-mint-canvas"
+
+[[versions]]
+version = "1.0.0"
+package = "https://github.com/WuLiAooo/openidea-mint-canvas/releases/download/v1.0.0/mint-canvas.theme-1.0.0.oiplugin"
+sha256 = "28e43736f5496d13d402493006a6c887f43a347cd031ddb53fddc11a261756b9"
